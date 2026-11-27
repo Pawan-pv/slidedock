@@ -1,0 +1,15 @@
+name = "slidedock-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "slidedock-db"
+database_id = "REPLACE_AFTER_D1_CREATE"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "slidedock-media"
+
+[triggers]
+crons = ["* * * * *"]

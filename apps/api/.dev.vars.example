@@ -1,0 +1,6 @@
+META_APP_ID=your_instagram_app_id
+META_APP_SECRET=your_instagram_app_secret
+META_REDIRECT_URI=https://slidedock-api.your-subdomain.workers.dev/api/oauth/instagram/callback
+R2_PUBLIC_BASE_URL=https://media.your-domain.com
+WEBHOOK_SECRET=replace_with_a_long_random_secret
+ALLOWED_ORIGIN=chrome-extension://your-extension-id
